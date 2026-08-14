@@ -1,0 +1,264 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 70px;
+  background: #4b4cf5;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 7%;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.login-container {
+  min-height: calc(100vh - 70px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  width: 480px;
+  padding: 30px;
+
+  border: 1px solid #ddd;
+  border-radius: 5px;
+
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.login-box h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-box label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+
+  border: 1px solid #ddd;
+  border-radius: 5px;
+
+  font-size: 15px;
+}
+
+.login-box button {
+  width: 100%;
+  margin-top: 20px;
+
+  padding: 12px;
+
+  background: #4b4cf5;
+  color: white;
+
+  border: none;
+  border-radius: 5px;
+
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-box p {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.home {
+  min-height: calc(100vh - 70px);
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+.home h1 {
+  font-size: 60px;
+  font-weight: 300;
+}
+
+.home button {
+  background: #4555bd;
+  color: white;
+
+  border: none;
+  padding: 12px 20px;
+
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cart-button {
+  background: transparent;
+  color: white;
+
+  border: none;
+
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.products {
+  max-width: 1000px;
+  margin: 50px auto;
+
+  display: grid;
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+
+  overflow: hidden;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  width: 100%;
+  height: 150px;
+
+  object-fit: cover;
+}
+
+.product-card h2,
+.product-card p {
+  margin-left: 15px;
+}
+
+.quantity-buttons {
+  display: flex;
+  gap: 8px;
+
+  padding: 10px 15px;
+}
+
+.quantity-buttons button,
+.cart-row button {
+  border: none;
+
+  background: #4655bd;
+  color: white;
+
+  width: 48px;
+  height: 32px;
+
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.modal-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0,0,0,0.55);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: white;
+
+  width: 600px;
+
+  padding: 30px;
+
+  border-radius: 5px;
+}
+
+.cart-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin: 15px 0;
+}
+
+.modal-actions {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 15px;
+
+  margin-top: 30px;
+}
+
+.modal-actions button {
+  padding: 12px 20px;
+
+  border: none;
+
+  background: #4655bd;
+
+  color: white;
+
+  cursor: pointer;
+}
+
+.checkout {
+  width: 80%;
+
+  margin: 120px auto;
+
+  padding: 30px;
+
+  border: 1px solid #ddd;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.checkout h1 {
+  text-align: center;
+
+  font-weight: 400;
+}
